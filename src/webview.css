@@ -1,4 +1,10 @@
+/* Joplin's panel page sets html { overflow: hidden } and wraps the panel in a
+   container with no height, so the root takes the panel viewport and scrolls. */
 .tt-root {
+  box-sizing: border-box;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
   font-family: var(--joplin-font-family, sans-serif);
   font-size: var(--joplin-font-size, 13px);
   color: var(--joplin-color, inherit);

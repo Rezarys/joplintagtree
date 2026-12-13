@@ -41,6 +41,14 @@ test('manifest passes the plugin repository checks', () => {
   assert.ok(manifest.categories.every((c) => allowed.includes(c)));
 });
 
+test('the panel root fills the panel viewport and scrolls (issue #1)', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'src', 'webview.css'), 'utf8');
+  const root = css.match(/\.tt-root\s*\{([^}]*)\}/)[1];
+  assert.match(root, /height:\s*100vh/);
+  assert.match(root, /overflow-y:\s*auto/);
+  assert.match(root, /box-sizing:\s*border-box/);
+});
+
 test('the bundle never writes to the data API', () => {
   const code = fs.readFileSync(path.join(ROOT, 'src', 'plugin.js'), 'utf8');
   assert.ok(!/joplin\.data\.(post|put|delete)/.test(code));

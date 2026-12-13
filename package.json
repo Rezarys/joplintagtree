@@ -1,6 +1,6 @@
 {
   "name": "joplin-plugin-tag-tree",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Joplin plugin: shows tags as a tree in a side panel, the hierarchy read from the tag name (project/alpha under project).",
   "keywords": [
     "joplin-plugin",

@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "io.github.rezarys.joplintagtree",
 	"app_min_version": "2.13",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"name": "Tag Tree",
 	"description": "Shows your tags as a tree in a side panel, the levels read from the tag name: \"project/alpha\" sits under \"project\". Separator is a setting. Read only: it never changes your tags or notes.",
 	"author": "Younes Z.",
@@ -26,6 +26,6 @@
 	"screenshots": [],
 	"icons": {},
 	"promo_tile": {},
-	"_publish_hash": "sha256:4dc1c49f233e24cbbd5beb051ed902ea2a4d82eacf35064f51ca7de55f501692",
+	"_publish_hash": "sha256:bb66d499da11394e2cd58d1909316e6d1132ed5e9aadca907bd7802b09259f1b",
 	"_publish_commit": ""
 }
